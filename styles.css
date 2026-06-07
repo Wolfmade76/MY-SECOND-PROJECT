@@ -1,0 +1,51 @@
+.container{
+display: flex;
+gap:20px;
+height: 300px;
+width: 500px;
+background: linear-gradient(to bottom right, red, black 65%) ;
+box-sizing: border-box;
+justify-content: center;
+align-items: center;
+position: absolute;
+top: 35%;
+left: 35%;
+bottom: 50%;
+right: 50%;
+border-radius: 5%;
+flex-direction: column;
+box-shadow: 10px 10px 10px;
+  transition: transform 2s ease-in-out, background 0.5s ease-in-out;
+}
+.card{
+display: flex;
+align-items: center;
+justify-content: center;
+border: 1px solid black;
+height: 150px;
+width: 150px;
+border-radius: 50%;
+background-color: black;
+
+}
+.card img{
+height: 100%;
+width: 100%;
+border-radius: 50%;
+border-color:white;
+border:1 solid white;
+}
+
+
+.container:hover{
+  background: linear-gradient(to bottom right, red 20%,black);
+  transform: scale(1.1);
+  transform: gradient 5s ease-in-out;
+}
+.card:hover{
+ transform: scale(1.01);
+}
+
+
+
+
